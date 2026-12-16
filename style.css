@@ -310,3 +310,11 @@ footer a { color:#fff; }
 }
 .breit.recht { padding-left:20px; padding-right:20px; }
 @media print { .portraet img { border:0; } footer { background:none; color:#000; } footer a { color:#000; } }
+/* 16.12.2026 "Alle Angebote" von jeder Seite gut sichtbar, dezent hervorgehoben (Danny TG 21:42Z/21:49Z) */
+nav a.alle { color:var(--akzent); font-weight:700; background:var(--akzent-hell); border:1.5px solid var(--akzent);
+             border-radius:7px; padding:3px 10px; }
+nav a.alle:hover, nav a.alle:focus-visible { background:var(--akzent); color:#fff; }
+footer a.alle { font-weight:700; border:1.5px solid rgba(255,255,255,.75); border-radius:7px; padding:3px 10px; }
+footer a.alle:hover, footer a.alle:focus-visible { background:#fff; color:var(--akzent); }
+@media (max-width:560px) { nav a.alle, nav a.alle:first-child { padding:3px 8px; } }
+@media print { nav a.alle, footer a.alle { background:none; border:0; padding:0; color:#000; } }
